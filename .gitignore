@@ -1,0 +1,43 @@
+# ── Trained models & vectorizers (large .pkl files) ──
+outputs/models/*.pkl
+outputs/models/
+
+# ── Generated plots ──
+outputs/plots/
+outputs/
+
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ── Scikit-learn dataset cache ──
+scikit_learn_data/
+
+# ── Virtual environments ──
+venv/
+env/
+.env/
+.venv/
+
+# ── Jupyter notebooks checkpoints ──
+.ipynb_checkpoints/
+
+# ── IDE / Editor files ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS files ──
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ── Logs ──
+*.log
